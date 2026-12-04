@@ -7,6 +7,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Changed
 - Documentation is now in English: CHANGELOG, ADRs, architecture, security audit, Next DevTools MCP comparison, test results and reports. ADR files were renamed to English slugs.
 
+### Added
+- `docs/remote-pre-go-live.md`: tests of a remote inspector behind a WebSocket gateway (simulation), questions for the infrastructure team and the plan; ADR 0013 (proposed): remote inspectors only through an explicit local bridge.
+
 ## [0.7.0] — 2026-11-20
 
 ### Changed (breaking): app names without the npm scope (issue #8)

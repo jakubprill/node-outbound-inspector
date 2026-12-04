@@ -52,6 +52,8 @@ Status: not yet verified on a built app (`next build` + `outbound-next start` te
 3. **A compromise for ad-hoc debugging:** a dedicated staging instance, started with the flag on demand,
    inspector on 127.0.0.1 only, tunnel access for one person, then switched off.
 
+> **Update (2026-12-04):** pre-go-live will expose the inspector through a WebSocket gateway — tests and plan in [remote-pre-go-live.md](remote-pre-go-live.md).
+
 ## To do (when we come back to this)
 
 - Test `outbound-next start --inspect=9230` on a built app (Next 16.4, test monorepo).

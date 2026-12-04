@@ -211,7 +211,7 @@ The Node inspector gives full control over a process, and whatever the tools ret
 - [`llms.txt`](llms.txt): integration and usage guide for AI agents
 - [Architecture and roadmap](docs/architecture.md), [decision records](docs/adr/)
 - [Security audit](docs/security-audit-2026-11-20.md), [comparison with Next DevTools MCP](docs/nextjs-mcp-comparison.md)
-- [portless](docs/portless.md), [built app and staging](docs/staging-built-app.md)
+- [portless](docs/portless.md), [built app and staging](docs/staging-built-app.md), [remote inspector on pre-go-live](docs/remote-pre-go-live.md)
 - [Original analysis: the problem, alternatives (proxy, OpenTelemetry/Jaeger), WebMCP, recommendations](docs/analysis.md)
 - [Test results](docs/test-results.md)
 - [Changelog](CHANGELOG.md)
